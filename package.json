@@ -1,0 +1,6 @@
+{
+  "name": "token-price-fetcher",
+  "version": "1.0.0",
+  "description": "token-price-fetcher — npm package",
+  "main": "index.js"
+}
